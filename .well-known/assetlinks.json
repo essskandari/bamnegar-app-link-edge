@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bamnegar.app",
+      "sha256_cert_fingerprints": [
+        "6A:1A:56:6F:F5:26:45:4F:F3:CD:C0:4F:29:73:21:50:C3:35:28:C0:0B:74:49:8D:59:20:0E:01:07:ED:4A:BE"
+      ]
+    }
+  }
+]
